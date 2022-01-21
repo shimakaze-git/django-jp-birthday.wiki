@@ -5,3 +5,4 @@
 - [GitHubの「Release」機能を使ってバージョン管理をする方法](https://vector-ium.com/github-release/)
 - [git tagの使い方まとめ](https://qiita.com/growsic/items/ed67e03fda5ab7ef9d08)
 - [Read the Docs(Sphinx)でオープンソースのドキュメントをいい感じに書いてみる](https://rcmdnk.com/blog/2016/05/01/computer-brew-file-github/)
+- [sphinx入門 その1 ドキュメントの自動生成](https://www.python.ambitious-engineer.com/archives/925)
