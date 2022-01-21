@@ -1,0 +1,6 @@
+- [より良いChangeLogを書くたの指針を示す「Keep a CHANGELOG」](https://softantenna.com/blog/keep-a-changeloag/)
+- [GitのTagの使い方](https://numb86-tech.hatenablog.com/entry/2017/03/26/123507)
+- [GitHub Actionsを使ってmasterへのプルリクマージでタグを付ける](https://qiita.com/gimKondo/items/00242811e30ab5ed60d0)
+
+- [GitHubの「Release」機能を使ってバージョン管理をする方法](https://vector-ium.com/github-release/)
+- [git tagの使い方まとめ](https://qiita.com/growsic/items/ed67e03fda5ab7ef9d08)
